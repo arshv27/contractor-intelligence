@@ -1,0 +1,29 @@
+# Contractor Intelligence Platform - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Scraping
+playwright>=1.40.0
+playwright-stealth>=1.0.6  # Anti-bot detection bypass
+
+# Data Validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0  # Async SQLite driver
+asyncpg>=0.29.0    # Async PostgreSQL driver (for production)
+
+# Async HTTP
+httpx>=0.25.0
+
+# AI / Search Tools
+openai>=1.0.0         # GPT-4o for insights generation
+tavily-python>=0.3.0  # Tavily search API (fallback enrichment)
+
+# UI Dashboard
+streamlit>=1.30.0
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
